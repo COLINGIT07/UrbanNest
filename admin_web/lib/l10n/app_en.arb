@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "appTitle": "UrbanNest Admin",
+  "adminDashboard": "Admin Dashboard",
+  "dashboard": "Dashboard",
+  "orders": "Orders",
+  "products": "Products",
+  "categories": "Categories",
+  "vouchers": "Vouchers",
+  "users": "Users",
+  "messages": "Messages",
+  "settings": "Settings",
+  "selectLanguage": "Select Language",
+  "language": "Language",
+  "english": "English",
+  "chinese": "Chinese",
+  "malay": "Malay",
+  "logout": "Log Out"
+}

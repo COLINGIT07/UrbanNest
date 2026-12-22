@@ -1,0 +1,19 @@
+{
+  "@@locale": "zh",
+  "appTitle": "UrbanNest 管理后台",
+  "adminDashboard": "管理仪表板",
+  "dashboard": "仪表板",
+  "orders": "订单管理",
+  "products": "商品管理",
+  "categories": "分类管理",
+  "vouchers": "优惠券管理",
+  "users": "用户管理",
+  "messages": "消息中心",
+  "settings": "设置",
+  "selectLanguage": "选择语言",
+  "language": "语言",
+  "english": "英文",
+  "chinese": "中文",
+  "malay": "马来文",
+  "logout": "退出登录"
+}

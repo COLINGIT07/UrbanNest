@@ -1,0 +1,19 @@
+{
+  "@@locale": "ms",
+  "appTitle": "Pentadbir UrbanNest",
+  "adminDashboard": "Papan Pemuka Pentadbir",
+  "dashboard": "Papan Pemuka",
+  "orders": "Pengurusan Pesanan",
+  "products": "Pengurusan Produk",
+  "categories": "Pengurusan Kategori",
+  "vouchers": "Pengurusan Baucar",
+  "users": "Pengurusan Pengguna",
+  "messages": "Pusat Mesej",
+  "settings": "Tetapan",
+  "selectLanguage": "Pilih Bahasa",
+  "language": "Bahasa",
+  "english": "Bahasa Inggeris",
+  "chinese": "Bahasa Cina",
+  "malay": "Bahasa Melayu",
+  "logout": "Log Keluar"
+}

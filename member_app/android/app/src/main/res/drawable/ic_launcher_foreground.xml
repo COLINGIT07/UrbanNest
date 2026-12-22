@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Gold Ring Accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="1.8"
+        android:pathData="M 54,18 A 36,36 0 1,0 54,90 A 36,36 0 1,0 54,18 Z" />
+
+    <!-- Urban Nest House Roof / Peak -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M 54,28 L 74,42 L 70,45 L 54,33.5 L 38,45 L 34,42 Z" />
+
+    <!-- Modern Luxury Armchair "U" Motif -->
+    <!-- Armchair Arms & Cushion Base -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M 38,48 L 44,48 L 44,66 C 44,69 46,71 49,71 L 59,71 C 62,71 64,69 64,66 L 64,48 L 70,48 L 70,66 C 70,73 65,77 58,77 L 50,77 C 43,77 38,73 38,66 Z" />
+
+    <!-- Inner Seat Cushion -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M 46,62 L 62,62 L 62,67 C 62,68.5 60.5,70 59,70 L 49,70 C 47.5,70 46,68.5 46,67 Z" />
+
+    <!-- Armchair Angle Legs -->
+    <path
+        android:fillColor="#B8860B"
+        android:pathData="M 43,77 L 39,84 L 42,84 L 46,77 Z
+                          M 65,77 L 69,84 L 66,84 L 62,77 Z" />
+</vector>

@@ -1,0 +1,53 @@
+name: urbannest_member
+description: UrbanNest Furniture - Member Mobile App with 3D & AR
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  intl: ^0.20.3
+  google_fonts: ^6.1.0
+  supabase_flutter: ^2.5.0
+  image_picker: ^1.0.7
+  file_picker: ^12.3.0
+  camera: ^0.10.5+9
+  model_viewer_plus: ^1.7.0
+  video_player: ^2.8.2
+  webview_flutter: ^4.14.1
+  pdf: ^3.13.1
+  printing: ^5.13.0
+  flutter_file_dialog: ^3.0.2
+  open_filex: ^4.5.0
+  share_plus: ^13.3.1
+  path_provider: ^2.1.6
+  permission_handler: ^11.3.1
+  # AR - ar_flutter_plugin or similar (platform dependent)
+  # For production you will integrate Octilo according to their docs
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/models/
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf

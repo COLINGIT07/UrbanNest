@@ -1,0 +1,4 @@
+﻿member_app/build/
+member_app/.dart_tool/
+member_app/.idea/
+.env
